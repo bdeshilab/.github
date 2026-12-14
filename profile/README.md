@@ -3,7 +3,7 @@
 </p>
 
 <p align="center"><b>AI · Mobility · Transportation</b><br>
-An independent nonprofit research lab, founded in September 2023, with roots in Bangladesh.</p>
+An independent nonprofit research lab, founded in September 2023, based in Bogura, 5800, Bangladesh.</p>
 
 <p align="center">
   <a href="https://bdeshilab.github.io">Website</a> ·
