@@ -49,7 +49,7 @@ The full list of articles in 20 journals is on [our website](https://bdeshilab.g
 
 ## Open tools and courses
 
-Free to use, and maintained by the founder of the lab, [Mahbub Hassan](https://github.com/mahbubchula).
+Maintained by the founder of the lab, [Mahbub Hassan](https://github.com/mahbubchula).
 
 - [**clickSUMO**](https://github.com/mahbubchula/clickSUMO): build and run SUMO traffic networks in one click.
 - [**SUMO MCP Server**](https://github.com/mahbubchula/SUMO_MCP-Server): lets AI agents search the SUMO documentation.
@@ -61,3 +61,7 @@ Free to use, and maintained by the founder of the lab, [Mahbub Hassan](https://g
 ## Join us
 
 We welcome students who want to do real research, and universities or agencies who want a joint study. You will work online, on real data, and grow into a coauthor. Send a short note about your interests to **[mahbub.hassan@ieee.org](mailto:mahbub.hassan@ieee.org)**.
+
+## Copyright and permission
+
+© 2026 B'deshi Emerging Research Lab, Bogura, 5800, Bangladesh. All rights reserved. Please do not copy, change or share the text, figures, logo or graphics on this page without our written permission. Each tool and course follows the license file in its own repository. If a repository has no license file, all rights are reserved. Published articles follow the license of their journal. To ask for permission, write to [mahbub.hassan@ieee.org](mailto:mahbub.hassan@ieee.org).
